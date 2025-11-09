@@ -8,7 +8,6 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-
 public class ModSounds
 {
     public static final DeferredRegister<SoundEvent> SOUND_EVENTS =
